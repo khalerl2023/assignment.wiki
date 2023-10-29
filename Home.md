@@ -1,7 +1,7 @@
 Welcome to the assignment wiki!
 <html>
 <head>
-<title>Assignment</title>
+<p>Assignment</p>
 </head>
 <body>
 <h1>HomePage</h1>
